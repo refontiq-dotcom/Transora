@@ -11,6 +11,14 @@
   <a href="https://portfolio.refontiq.com">Portfolio Refontiq</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/refontiq-dotcom/Transora/actions/workflows/ci.yml"><img src="https://github.com/refontiq-dotcom/Transora/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <img src="https://img.shields.io/badge/Node.js-20-339933?logo=nodedotjs&logoColor=white" alt="Node.js 20" />
+  <img src="https://img.shields.io/badge/Express-4-000000?logo=express&logoColor=white" alt="Express 4" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript 5" />
+  <img src="https://img.shields.io/badge/PostgreSQL-15-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL 15" />
+</p>
+
 ---
 
 ## Présentation
@@ -22,16 +30,6 @@ Le projet rassemble dans un même système les données des entreprises, le rés
 TRANSORA ne se limite donc pas à un formulaire de réservation. Son objectif technique est de fournir un socle opérationnel commun aux différents métiers d'une compagnie, avec des règles cohérentes et des accès adaptés aux responsabilités de chacun.
 
 > **En une phrase :** TRANSORA relie la planification des voyages, la vente des billets et l'exploitation quotidienne d'une entreprise de transport.
-
-## Licence
-
-TRANSORA est un logiciel propriétaire. Le code source est publié sur GitHub à des fins de présentation, de consultation et d’évaluation du projet. Cette visibilité ne constitue pas une autorisation de réutiliser le logiciel.
-
-Sauf autorisation écrite préalable du titulaire des droits, toute copie, reproduction, modification, redistribution, publication, mise à disposition ou exploitation commerciale de tout ou partie du code de TRANSORA est interdite.
-
-Le projet est distribué **sans licence open source**. Les composants, bibliothèques et ressources de tiers restent soumis à leurs propres licences et conditions. Les marques, logos, noms commerciaux et éléments graphiques ne sont pas concédés par le présent dépôt.
-
-Consultez le fichier [LICENSE](LICENSE) à la racine du dépôt pour connaître les conditions applicables.
 
 ## Le problème auquel TRANSORA répond
 
@@ -567,9 +565,20 @@ Le projet suit des principes destinés à préserver la cohérence du système :
 
 Les décisions structurantes et les modifications touchant aux données ou aux opérations sensibles doivent être examinées avec attention.
 
-
 ## Contact et liens
 
 - **Projet :** [transora.refontiq.com](https://transora.refontiq.com/)
 - **Dépôt GitHub :** [refontiq-dotcom/Transora](https://github.com/refontiq-dotcom/Transora)
 - **Portfolio :** [portfolio.refontiq.com](https://portfolio.refontiq.com)
+
+---
+
+## Licence
+
+TRANSORA est un logiciel propriétaire. Le code source est publié sur GitHub à des fins de présentation, de consultation et d’évaluation du projet. Cette visibilité ne constitue pas une autorisation de réutiliser le logiciel.
+
+Sauf autorisation écrite préalable du titulaire des droits, toute copie, reproduction, modification, redistribution, publication, mise à disposition ou exploitation commerciale de tout ou partie du code de TRANSORA est interdite.
+
+Le projet est distribué **sans licence open source**. Les composants, bibliothèques et ressources de tiers restent soumis à leurs propres licences et conditions. Les marques, logos, noms commerciaux et éléments graphiques ne sont pas concédés par le présent dépôt.
+
+Consultez le fichier [LICENSE](LICENSE) à la racine du dépôt pour connaître les conditions applicables.
