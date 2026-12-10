@@ -530,7 +530,7 @@ Plusieurs répertoires contiennent des éléments de travail qui ne sont pas mon
 
 | Domaine | État constaté dans le code vérifié |
 |---|---|
-| Intégration TrouveTout | Squelette avec TODO et réponses de démonstration |
+| Intégration Trouvetou | Squelette avec TODO et réponses de démonstration |
 | Intelligence artificielle | Génération d'alertes de démonstration, sans moteur IA connecté |
 | Recherche d'itinéraires et correspondances | Réponse statique de démonstration, sans moteur réel de calcul |
 | Mode hors ligne | Structure de cache simulée, sans synchronisation complète |
@@ -538,7 +538,7 @@ Plusieurs répertoires contiennent des éléments de travail qui ne sont pas mon
 
 ### Évolutions à distinguer des fonctions livrées
 
-Les correspondances multi-opérateurs, la synchronisation complète avec TrouveTout, les intégrations de paiement réelles, le mode hors ligne synchronisé et les fonctions d'assistance par IA constituent des évolutions à construire ou à finaliser. Elles ne doivent pas être confondues avec les routes et modules déjà raccordés.
+Les correspondances multi-opérateurs, la synchronisation complète avec Trouvetou, les intégrations de paiement réelles, le mode hors ligne synchronisé et les fonctions d'assistance par IA constituent des évolutions à construire ou à finaliser. Elles ne doivent pas être confondues avec les routes et modules déjà raccordés.
 
 ## Principes de développement
 
