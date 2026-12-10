@@ -312,7 +312,6 @@ TRANSORA est construit autour d'une API REST modulaire en TypeScript. L'applicat
 - **Transactions :** les opérations qui modifient plusieurs éléments liés doivent préserver la cohérence des données.
 - **Traçabilité :** les événements importants peuvent être consignés dans le module d'audit.
 - **Validation des entrées :** les routes utilisent des contrôles de format et de cohérence.
-- **IA assistive :** les éventuelles fonctions d'assistance ne doivent pas remplacer les contrôles métier critiques.
 
 ### Organisation du code
 
@@ -558,9 +557,6 @@ Le projet suit des principes destinés à préserver la cohérence du système :
 
 Les décisions structurantes et les modifications touchant aux données ou aux opérations sensibles doivent être examinées avec attention.
 
-## Licence
-
-Le champ license du fichier package.json indique actuellement MIT. Cette métadonnée doit être cohérente avec le fichier de licence effectivement publié à la racine du dépôt. En l'absence de vérification d'un fichier LICENSE correspondant, ce README ne formule pas de revendication juridique supplémentaire.
 
 ## Contact et liens
 
