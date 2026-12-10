@@ -23,6 +23,16 @@ TRANSORA ne se limite donc pas à un formulaire de réservation. Son objectif te
 
 > **En une phrase :** TRANSORA relie la planification des voyages, la vente des billets et l'exploitation quotidienne d'une entreprise de transport.
 
+## Licence
+
+TRANSORA est un logiciel propriétaire. Le code source est publié sur GitHub à des fins de présentation, de consultation et d’évaluation du projet. Cette visibilité ne constitue pas une autorisation de réutiliser le logiciel.
+
+Sauf autorisation écrite préalable du titulaire des droits, toute copie, reproduction, modification, redistribution, publication, mise à disposition ou exploitation commerciale de tout ou partie du code de TRANSORA est interdite.
+
+Le projet est distribué **sans licence open source**. Les composants, bibliothèques et ressources de tiers restent soumis à leurs propres licences et conditions. Les marques, logos, noms commerciaux et éléments graphiques ne sont pas concédés par le présent dépôt.
+
+Consultez le fichier [LICENSE](LICENSE) à la racine du dépôt pour connaître les conditions applicables.
+
 ## Le problème auquel TRANSORA répond
 
 Une entreprise de transport doit coordonner plusieurs équipes et maintenir des informations cohérentes entre ses gares, ses véhicules et ses canaux de vente.
